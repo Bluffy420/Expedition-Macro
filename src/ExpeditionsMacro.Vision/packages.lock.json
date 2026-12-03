@@ -4,13 +4,13 @@
     "net10.0-windows10.0.19041": {
       "OpenCvSharp4.Windows": {
         "type": "Direct",
-        "requested": "[4.13.0.20260627, )",
-        "resolved": "4.13.0.20260627",
-        "contentHash": "YYJAej4HZYPmN+fG2MCUFDZ/hxsb66PJxAxKuVLFolysGl6opszhILRT2NO/ZEagnlqZ3mlUYGiOjCN0Jj276A==",
+        "requested": "[4.14.0.20261127, )",
+        "resolved": "4.14.0.20261127",
+        "contentHash": "VLnj1otJZZBpWm+fSq0lqkOqAQCdrgBng7k1bn9x4bjjgmGKEFbuNnKjd6PcXuZOtjWSXcsFpB8EYAKPb2XpbA==",
         "dependencies": {
-          "OpenCvSharp4": "4.13.0.20260627",
-          "OpenCvSharp4.WpfExtensions": "4.13.0.20260627",
-          "OpenCvSharp4.runtime.win": "4.13.0.20260627"
+          "OpenCvSharp4": "4.14.0.20261127",
+          "OpenCvSharp4.WpfExtensions": "4.14.0.20261127",
+          "OpenCvSharp4.runtime.win": "4.14.0.20261127"
         }
       },
       "Microsoft.Win32.SystemEvents": {
@@ -20,20 +20,20 @@
       },
       "OpenCvSharp4": {
         "type": "Transitive",
-        "resolved": "4.13.0.20260627",
-        "contentHash": "nYk95jkyYY9f0sF5KqZ3OB1SWkmqsfV7eN0ROiQds/rxpSn0v1G0QIedMbwuqbdPhvQnOIG2DDmpkLnHEJMh8Q=="
+        "resolved": "4.14.0.20261127",
+        "contentHash": "3hryJS8kw169RQHyyr3RWgyFzgvz5G9w+VdLxzqv9NwsiZ/UeMTtL6kQEWjwNVsheaQDN4yeFtv9g9SD+ENS3Q=="
       },
       "OpenCvSharp4.runtime.win": {
         "type": "Transitive",
-        "resolved": "4.13.0.20260627",
-        "contentHash": "POIxR+CTpwHJIdam6wd8U2fprWv5QnIUw50jw79WEGb37He3T1h11SdtwSj9p2PLSfrzonMjO2t71wqi5uFsoQ=="
+        "resolved": "4.14.0.20261127",
+        "contentHash": "cOS7u1xyY9O/DPmZuTi//5/rgcNUmT1T1A5zUyavpbTZuXpTveJqFKw02kjRIW2F5Pz/ktcXgvAdyX/znhdAvA=="
       },
       "OpenCvSharp4.WpfExtensions": {
         "type": "Transitive",
-        "resolved": "4.13.0.20260627",
-        "contentHash": "6cxOJWTuwUGFPgeyrjCQGVtulK25ej1G6f+wW5fVUrgPSNKlUCOOpPAkgq1kHFJ22mNJAlIR8OrKpafBtS8kCA==",
+        "resolved": "4.14.0.20261127",
+        "contentHash": "CAVgZtlyPe1zOn2AHn3QvtEi6yblK4dkMb9Kv02r1vfYmNnce4+zE5E3k0xf2oVt3epv1OyZHLtCP5l5IvaJTA==",
         "dependencies": {
-          "OpenCvSharp4": "4.13.0.20260627",
+          "OpenCvSharp4": "4.14.0.20261127",
           "System.Drawing.Common": "10.0.9"
         }
       },
